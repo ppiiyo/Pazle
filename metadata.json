@@ -1,0 +1,6 @@
+{
+  "name": "Честный пазл",
+  "description": "Тактильная головоломка 8×8 без рекламы и интернета с режимом «Расклад дня» и коллекцией тем и открыток.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
